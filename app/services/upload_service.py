@@ -7,8 +7,8 @@ class UploadService:
 
         stored_filename = f"{job_id}.pdf"
 
-        # file_path = LocalStorage.save_pdf(file, stored_filename)
-        print(f"File uploaded successfully with job_id: {job_id}, stored_filename: {stored_filename}")
+        file_path = LocalStorage.save_pdf(file, stored_filename)
+        # print(f"File uploaded successfully with job_id: {job_id}, stored_filename: {stored_filename}")
 
         return {
             "job_id": job_id,

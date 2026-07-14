@@ -1,10 +1,9 @@
 from typing import Any
 
 from fastapi import FastAPI
-from CADCON_BACKEND.app.services.upload_service import UploadService
+from app.services.upload_service import UploadService
 from app.api.router import api_router
 # from core.config import settings
-
 
 
 
@@ -15,6 +14,7 @@ app = FastAPI(
 )
 
 app.include_router(api_router)
+
 
 
 @app.get("/")
