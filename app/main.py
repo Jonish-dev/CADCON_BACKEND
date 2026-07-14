@@ -1,4 +1,7 @@
+from typing import Any
+
 from fastapi import FastAPI
+from CADCON_BACKEND.app.services.upload_service import UploadService
 from app.api.router import api_router
 # from core.config import settings
 
@@ -19,6 +22,12 @@ async def root():
     return {
         "message": "CADCON Backend Running"
     }
+@app.post("/upload")
+async def upload_file(file: Any):
+     return {
+        "message": "CADCON Backend Running"
+    }
+    # return await UploadService.upload(file)
 @app.get("/config")
 async def get_config():
     return {
